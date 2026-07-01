@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REVI | Sign Up</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS directly via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+            display: ['Sora', 'sans-serif'],
+          },
+          colors: {
+            revi: {
+              blue: '#2563eb',
+              bluedark: '#1d4fd6',
+              ink: '#16244a',
+              muted: '#6b7690',
+              border: '#dfe4ee',
+              amber: '#f5a524',
+              amberdark: '#e08e0b',
+            },
+          },
+          boxShadow: {
+            card: '0 30px 60px -20px rgba(22, 36, 74, 0.25), 0 10px 20px -10px rgba(22, 36, 74, 0.08)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(10px, -10px) scale(1.04); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.85) rotate(-6deg); }
+      to { opacity: 1; transform: scale(1) rotate(-6deg); }
+    }
+
+    .animate-fade-up { animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .delay-2 { animation-delay: 0.16s; }
+
+    .float-slow { animation: floatY 6s ease-in-out infinite; }
+    .drift-slow { animation: drift 10s ease-in-out infinite; }
+    .drift-slower { animation: drift 14s ease-in-out infinite; }
+    .twinkle { animation: twinkle 2.6s ease-in-out infinite; }
+    .twinkle-delay { animation: twinkle 2.6s ease-in-out infinite; animation-delay: 1.1s; }
+    .badge-pop { animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.5s both; }
+
+    .answer-grid {
+      background-image:
+        linear-gradient(rgba(37, 99, 235, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px);
+      background-size: 34px 34px;
+    }
+
+    .field-icon-input:focus {
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-fade-up, .float-slow, .drift-slow, .drift-slower, .twinkle, .twinkle-delay, .badge-pop {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-800 antialiased overflow-hidden">
+
+  <div class="flex h-screen overflow-hidden">
+
+    <!-- LEFT PANEL -->
+    <div class="hidden md:flex flex-1 relative flex-col items-center justify-center overflow-hidden p-10
+                bg-gradient-to-br from-[#eef4ff] via-[#e4ecff] to-[#d3e3ff]">
+
+      <div class="absolute inset-0 answer-grid opacity-70"></div>
+
+      <div class="absolute w-80 h-80 bg-blue-300/30 rounded-full blur-3xl top-10 -left-20 drift-slow"></div>
+      <div class="absolute w-96 h-96 bg-indigo-300/30 rounded-full blur-3xl bottom-0 right-0 drift-slower"></div>
+      <div class="absolute w-56 h-56 bg-amber-200/30 rounded-full blur-3xl top-1/3 right-10 drift-slow"></div>
+
+      <span class="absolute top-[12%] left-[15%] text-revi-amber text-3xl twinkle">✦</span>
+      <span class="absolute bottom-[24%] right-[14%] text-revi-amber text-xl twinkle-delay">✦</span>
+      <span class="absolute top-[22%] right-[22%] text-revi-blue/70 text-lg twinkle-delay">✦</span>
+
+      <div class="text-center mb-5 z-10 animate-fade-up">
+        <img src="/images/REVI Logo.png" alt="REVI logo" class="w-56 mx-auto mb-2" />
+        <p class="text-[#4a5a80] font-medium text-[15px] tracking-wide">AI-Powered. Review Smarter. Pass with REVI.</p>
+      </div>
+
+      <div class="relative z-10 animate-fade-up delay-2">
+        <img src="images/Tamaraw Logo 1.png" alt="REVI mascot" class="max-w-[380px] w-4/5 float-slow" />
+
+        <div class="badge-pop absolute -top-3 -right-2 sm:right-2 bg-white rounded-2xl shadow-card px-4 py-2.5 flex items-center gap-2 border border-revi-border/70 -rotate-6">
+          <div class="w-8 h-8 rounded-full bg-amber-100 flex items-center justify-center shrink-0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e08e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l3 6 6 .9-4.5 4.3 1 6-5.5-3-5.5 3 1-6L3 8.9 9 8z"/>
+            </svg>
+          </div>
+          <div class="text-left leading-tight">
+            <p class="text-[11px] text-revi-muted font-medium">Start today</p>
+            <p class="text-[13px] font-bold text-revi-ink">Earn your first XP</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="flex flex-1 items-center justify-center bg-white p-6 sm:p-10 relative overflow-y-auto">
+
+      <div class="absolute w-[420px] h-[420px] bg-gradient-to-br from-revi-blue/10 to-revi-amber/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="w-full max-w-[430px] bg-white rounded-3xl shadow-card border border-slate-100 p-10 relative overflow-hidden animate-fade-up my-8">
+
+        <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-revi-blue via-revi-blue to-revi-amber"></div>
+
+        <div class="md:hidden text-center mb-6">
+          <img src="/images/revi-logo.png" alt="REVI" class="w-32 mx-auto" />
+        </div>
+
+        <span class="inline-block text-[11px] font-bold tracking-[0.14em] text-revi-blue bg-blue-50 px-3 py-1 rounded-full mb-4 uppercase">
+          Create Account
+        </span>
+
+        <h1 class="font-display text-[28px] font-bold text-revi-ink mb-1 leading-tight">Join REVI</h1>
+        <p class="text-revi-muted text-sm mb-7">Start your review journey today.</p>
+
+        <% if (typeof error !== 'undefined' && error) { %>
+          <div class="bg-red-50 text-red-600 text-sm px-3.5 py-2.5 rounded-lg mb-4 border border-red-100">
+            <%= error %>
+          </div>
+        <% } %>
+
+        <form action="/signup" method="POST" id="signupForm">
+
+          <label for="username" class="block text-[13.5px] font-semibold text-slate-700 mb-1.5 mt-4">
+            Username
+          </label>
+          <div class="relative">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Choose a username"
+              value="<%= typeof oldInput !== 'undefined' && oldInput ? oldInput.username : '' %>"
+              required
+              class="field-icon-input w-full pl-10 pr-3.5 py-3 text-sm border-[1.5px] border-revi-border rounded-[10px]
+                     outline-none focus:border-revi-blue transition-all"
+            />
+          </div>
+
+          <label for="email" class="block text-[13.5px] font-semibold text-slate-700 mb-1.5 mt-4">
+            Email
+          </label>
+          <div class="relative">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z"/>
+                <path d="m22 6-10 7L2 6"/>
+              </svg>
+            </span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              value="<%= typeof oldInput !== 'undefined' && oldInput ? oldInput.email : '' %>"
+              required
+              class="field-icon-input w-full pl-10 pr-3.5 py-3 text-sm border-[1.5px] border-revi-border rounded-[10px]
+                     outline-none focus:border-revi-blue transition-all"
+            />
+          </div>
+
+          <label for="password" class="block text-[13.5px] font-semibold text-slate-700 mb-1.5 mt-4">
+            Password
+          </label>
+          <div class="relative">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Create a password"
+              required
+              minlength="6"
+              class="field-icon-input w-full pl-10 pr-11 py-3 text-sm border-[1.5px] border-revi-border rounded-[10px]
+                     outline-none focus:border-revi-blue transition-all"
+            />
+            <button
+              type="button"
+              id="togglePassword"
+              aria-label="Show password"
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-revi-blue transition-colors"
+            >
+              <svg id="eyeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+
+          <label for="confirmPassword" class="block text-[13.5px] font-semibold text-slate-700 mb-1.5 mt-4">
+            Confirm Password
+          </label>
+          <div class="relative">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              placeholder="Re-enter your password"
+              required
+              minlength="6"
+              class="field-icon-input w-full pl-10 pr-11 py-3 text-sm border-[1.5px] border-revi-border rounded-[10px]
+                     outline-none focus:border-revi-blue transition-all"
+            />
+            <button
+              type="button"
+              id="toggleConfirmPassword"
+              aria-label="Show password"
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-revi-blue transition-colors"
+            >
+              <svg id="eyeIconConfirm" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+
+          <label class="flex items-start gap-2 mt-4 text-[13px] font-medium text-slate-600 cursor-pointer">
+            <input type="checkbox" name="agreeTerms" required class="accent-revi-blue mt-0.5" />
+            <span>I agree to the <a href="/terms" class="text-revi-blue hover:underline">Terms</a> &amp; <a href="/privacy" class="text-revi-blue hover:underline">Privacy Policy</a></span>
+          </label>
+
+          <button
+            type="submit"
+            class="w-full mt-5 py-3.5 bg-gradient-to-r from-revi-blue to-revi-bluedark hover:from-revi-bluedark hover:to-revi-blue
+                   text-white text-[15px] font-semibold rounded-[10px] transition-all shadow-lg shadow-blue-600/20
+                   hover:shadow-xl hover:shadow-blue-600/30 hover:-translate-y-0.5 active:translate-y-0"
+          >
+            Sign Up
+          </button>
+        </form>
+
+        <p class="text-center mt-6 text-[13.5px] text-revi-muted">
+          Already have an account?
+          <a href="/login" class="text-revi-blue font-semibold hover:underline">Log in</a>
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>
